@@ -7,6 +7,7 @@ const $ = (s, p = document) => p.querySelector(s),
   panels = $$(".project-panel"),
   status = $("#sceneStatus"),
   soundButton = $("#soundButton"),
+  soundState = $("#soundState"),
   audio = $("#audio"),
   labels = {
     inicio: "01 / início",
@@ -16,6 +17,16 @@ const $ = (s, p = document) => p.querySelector(s),
   };
 audio.volume = 0.25;
 $("#year").textContent = new Date().getFullYear();
+const tabsList = $(".project-tabs"),
+  mobileTabs = matchMedia("(max-width: 720px)");
+function syncTabOrientation() {
+  tabsList.setAttribute(
+    "aria-orientation",
+    mobileTabs.matches ? "horizontal" : "vertical",
+  );
+}
+mobileTabs.addEventListener("change", syncTabOrientation);
+syncTabOrientation();
 function goTo(view, focus = false) {
   const scene = $(`[data-scene="${view}"]`);
   if (!scene) return;
@@ -114,13 +125,13 @@ soundButton.addEventListener("click", async () => {
     try {
       await audio.play();
       soundButton.setAttribute("aria-pressed", "true");
-      soundButton.innerHTML = "som <span>on</span>";
+      soundState.textContent = "on";
     } catch {
-      soundButton.textContent = "som indisponível";
+      soundState.textContent = "indisponível";
     }
   } else {
     audio.pause();
     soundButton.setAttribute("aria-pressed", "false");
-    soundButton.innerHTML = "som <span>off</span>";
+    soundState.textContent = "off";
   }
 });

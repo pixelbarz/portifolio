@@ -9,7 +9,7 @@ Meu portfólio pessoal como desenvolvedor front-end. Este é um espaço para con
 - Uma apresentação sobre mim e o que valorizo ao criar interfaces.
 - Projetos autorais e trabalhos para clientes.
 - Links para meu LinkedIn, GitHub e outros canais de contato.
-- Uma navegação interativa, com visual inspirado em interfaces digitais.
+- Uma navegação interativa, com visual editorial monocromático inspirado em arquivos e fichas técnicas.
 
 ## Projetos em destaque
 
