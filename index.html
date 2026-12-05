@@ -1,558 +1,174 @@
-<!DOCTYPE html>
+﻿<!doctype html>
 <html lang="pt-BR">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#E8E6DF">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>José Braz · PixelBarz — Portfólio</title>
     <meta
       name="description"
-      content="Arquivo pessoal de PixelBarz, desenvolvedor front-end. Perfil, projetos e canais de contato."
-   >
-    <meta property="og:title" content="PixelBarz">
+      content="Conheça José Braz (PixelBarz), estudante e desenvolvedor front-end. Projetos de software, trajetória acadêmica e estudos de back-end."
+    />
+    <meta name="theme-color" content="#f9f8f4" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="José Braz · PixelBarz" />
     <meta
       property="og:description"
-      content="Interfaces e experiências digitais feitas com cuidado."
-   >
+      content="Projetos, estudos e notas de um desenvolvedor front-end e aspirante a engenheiro de software."
+    />
+    <meta property="og:url" content="https://pixelbarz.github.io/portifolio/" />
     <meta
       property="og:image"
       content="https://pixelbarz.github.io/portifolio/preview1.png"
-   >
-    <meta property="og:url" content="https://pixelbarz.github.io/portifolio/">
-    <title>PixelBarz - Web Developer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62.5..125,400..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
-      rel="stylesheet"
-   >
-    <link rel="stylesheet" href="style.css">
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://pixelbarz.github.io/portifolio/" />
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("theme") ||
+          (matchMedia("(prefers-color-scheme:dark)").matches
+            ? "dark"
+            : "light");
+      } catch {}
+    </script>
+    <script defer src="content.js"></script>
+    <script defer src="script.js"></script>
   </head>
   <body>
-    <a class="skip-link" href="#workspace">Pular para o conteúdo</a>
-    <div class="noise" aria-hidden="true"></div>
-
-    <main class="experience" id="workspace">
-      <header class="system-bar">
-        <a
-          class="wordmark"
-          href="#inicio"
-          data-view="inicio"
-          aria-label="PixelBarz, voltar ao início"
-          >pixelbarz</span><small>001</small></a
-        >
-        <p class="system-title">Arquivo pessoal / 2026</p>
-        <button
-          class="sound-button"
-          id="soundButton"
-          type="button"
-          aria-pressed="false"
-        >
-          som <span id="soundState">off</span>
-        </button>
-        <audio id="audio" src="persona.mp3" loop preload="none"></audio>
-      </header>
-
-      <nav class="scene-nav" aria-label="Índice do arquivo">
-        <p class="nav-caption">Índice</p>
-        <button
-          class="scene-link is-active"
-          type="button"
-          data-view="inicio"
-          aria-current="page"
-        >
-          <span class="num">01</span>início
-        </button>
-        <button class="scene-link" type="button" data-view="perfil">
-          <span class="num">02</span>perfil
-        </button>
-        <button class="scene-link" type="button" data-view="projetos">
-          <span class="num">03</span>projetos
-        </button>
-        <button class="scene-link" type="button" data-view="contato">
-          <span class="num">04</span>contato
-        </button>
-        <p class="nav-legend">Teclas 1–4 / ← →</p>
-      </nav>
-
-      <div class="scene-stage">
-        <section
-          class="scene home-scene is-active"
-          id="inicio"
-          data-scene="inicio"
-          aria-labelledby="home-title"
-        >
-          <p class="doc-head">
-            <span class="doc-mark" aria-hidden="true"></span>
-            <span>Ficha 01 / Identificação</span>
-            <span>ref. PX-001</span>
-          </p>
-
-          <div class="home-grid">
-            <div class="home-copy">
-              <p class="scene-kicker">Desenvolvedor front-end</p>
-              <h1 id="home-title" tabindex="-1">
-                <span class="line"><span>Eu construo</span></span>
-                <span class="line"><span>interfaces que</span></span>
-                <span class="line"><span>pedem interação.</span></span>
-              </h1>
-              <p class="home-intro">
-                PixelBarz (eu :P) cria experiências digitais bonitas, expressivas
-                e leves para usar.
-              </p>
-              <div class="home-actions">
-                <button class="action-button" type="button" data-view="projetos">
-                  Explorar projetos
-                  <span class="arrow" aria-hidden="true">↘</span>
-                </button>
-                <button class="quiet-action" type="button" data-view="perfil">
-                  Ler o perfil
-                </button>
-              </div>
-            </div>
-
-            <figure class="portrait-panel">
-              <span class="portrait-index" aria-hidden="true">PX-001 / evidência</span>
-              <div class="portrait-frame">
-                <img
-                  src="fotos/lpfp.jpg"
-                  width="736"
-                  height="736"
-                  alt="Imagem de perfil de PixelBarz"
-                  fetchpriority="high"
-               >
-              </div>
-              <span class="file-stamp" aria-hidden="true">arquivo pessoal</span>
-              <figcaption>
-                <span>Fig. 01 — PixelBarz</span>
-                <span>front-end / interface</span>
-              </figcaption>
-            </figure>
-          </div>
-
-          <p class="interaction-hint">
-            Use as áreas do arquivo ou as teclas 1–4.
-          </p>
-        </section>
-
-        <section
-          class="scene profile-scene"
-          id="perfil"
-          data-scene="perfil"
-          aria-labelledby="profile-title"
-          hidden
-        >
-          <p class="doc-head">
-            <span class="doc-mark" aria-hidden="true"></span>
-            <span>Ficha 02 / Perfil operacional</span>
-            <span>ref. PX-002</span>
-          </p>
-
-          <div class="profile-grid">
-            <div class="profile-heading">
-              <p class="scene-kicker">Perfil operacional</p>
-              <h2 id="profile-title" tabindex="-1">
-                Estrutura antes<br>do efeito.
-              </h2>
-            </div>
-
-            <div class="profile-content">
-              <p class="profile-lead">
-                Sou estudante e, no tempo livre, construo sites. Gosto de
-                melhorar estruturas e criar uma boa experiência para os usuários.
-              </p>
-
-              <ol class="principles" aria-label="Princípios de trabalho">
-                <li>
-                  <span class="num">01</span>
-                  <h3>Clareza</h3>
-                  <p>
-                    Uma base bem organizada deixa qualquer experiência mais fácil
-                    de usar e manter.
-                  </p>
-                </li>
-                <li>
-                  <span class="num">02</span>
-                  <h3>Leveza</h3>
-                  <p>
-                    A performance faz parte de um site realmente bem feito.
-                  </p>
-                </li>
-                <li>
-                  <span class="num">03</span>
-                  <h3>Direção</h3>
-                  <p>
-                    Visual bom orienta, cria ritmo e ajuda a comunicar melhor com
-                    o usuário.
-                  </p>
-                </li>
-              </ol>
-
-              <section class="skills" aria-labelledby="skills-label">
-                <p class="skills-label" id="skills-label">Instrumentos</p>
-                <ul class="skill-list">
-                  <li>HTML</li>
-                  <li>CSS</li>
-                  <li>JavaScript</li>
-                  <li>UI/UX</li>
-                  <li>Animação</li>
-                  <li>GitHub Pages</li>
-                </ul>
-              </section>
-            </div>
-          </div>
-        </section>
-
-        <section
-          class="scene projects-scene"
-          id="projetos"
-          data-scene="projetos"
-          aria-labelledby="projects-title"
-          hidden
-        >
-          <p class="doc-head">
-            <span class="doc-mark" aria-hidden="true"></span>
-            <span>Ficha 03 / Arquivo selecionado</span>
-            <span>ref. PX-003</span>
-          </p>
-
-          <div class="projects-grid">
-            <aside class="project-index">
-              <h2 id="projects-title" tabindex="-1">Project index.</h2>
-              <div class="project-tabs" role="tablist" aria-label="Projetos">
-                <button
-                  class="project-tab is-active"
-                  id="tab-casa"
-                  role="tab"
-                  type="button"
-                  aria-selected="true"
-                  aria-controls="project-casa"
-                  data-project="casa"
-                >
-                  <span class="num">01</span>Casa Trigo Zero
-                </button>
-                <button
-                  class="project-tab"
-                  id="tab-links"
-                  role="tab"
-                  type="button"
-                  aria-selected="false"
-                  aria-controls="project-links"
-                  data-project="links"
-                  tabindex="-1"
-                >
-                  <span class="num">02</span>Página de Links
-                </button>
-                <button
-                  class="project-tab"
-                  id="tab-bio"
-                  role="tab"
-                  type="button"
-                  aria-selected="false"
-                  aria-controls="project-bio"
-                  data-project="bio"
-                  tabindex="-1"
-                >
-                  <span class="num">03</span>Biocalculadora
-                </button>
-                <button
-                  class="project-tab"
-                  id="tab-study"
-                  role="tab"
-                  type="button"
-                  aria-selected="false"
-                  aria-controls="project-study"
-                  data-project="study"
-                  tabindex="-1"
-                >
-                  <span class="num">04</span>StudyOS
-                </button>
-                <button
-                  class="project-tab"
-                  id="tab-teemo"
-                  role="tab"
-                  type="button"
-                  aria-selected="false"
-                  aria-controls="project-teemo"
-                  data-project="teemo"
-                  tabindex="-1"
-                >
-                  <span class="num">05</span>TeemoBOT
-                </button>
-              </div>
-            </aside>
-
-            <div class="project-screen">
-              <article
-                class="project-panel is-active"
-                id="project-casa"
-                role="tabpanel"
-                aria-labelledby="tab-casa"
-              >
-                <div class="project-visual">
-                  <img
-                    src="fotos/casatrigozero.jpg"
-                    width="1272"
-                    height="1280"
-                    alt="Prévia do site Casa Trigo Zero"
-                 >
-                </div>
-                <div class="project-information">
-                  <p class="project-meta">Cliente real / landing page</p>
-                  <h3>Casa Trigo Zero</h3>
-                  <p class="description">
-                    Uma presença digital acolhedora, pensada para apresentar a
-                    casa com clareza.
-                  </p>
-                  <div class="project-tech">
-                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
-                  </div>
-                  <a
-                    class="project-link"
-                    href="https://pixelbarz.github.io/casatrigozero/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Abrir projeto Casa Trigo Zero em nova aba"
-                    >Abrir projeto <span class="arrow" aria-hidden="true">↗</span></a
-                  >
-                </div>
-              </article>
-
-              <article
-                class="project-panel"
-                id="project-links"
-                role="tabpanel"
-                aria-labelledby="tab-links"
-                hidden
-              >
-                <div class="project-visual">
-                  <img
-                    src="fotos/lpfp2.jpg"
-                    width="736"
-                    height="736"
-                    alt="Prévia da página de links PixelBarz"
-                    loading="lazy"
-                 >
-                </div>
-                <div class="project-information">
-                  <p class="project-meta">Autoral / página de links</p>
-                  <h3>Minha Página de Links</h3>
-                  <p class="description">
-                    Um lugar fluido e moderno para reunir links (os meus links
-                    :D), com identidade própria e criatividade.
-                  </p>
-                  <div class="project-tech">
-                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
-                  </div>
-                  <a
-                    class="project-link"
-                    href="https://pixelbarz.github.io/linksdobarz/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Abrir projeto Minha Página de Links em nova aba"
-                    >Abrir projeto <span class="arrow" aria-hidden="true">↗</span></a
-                  >
-                </div>
-              </article>
-
-              <article
-                class="project-panel"
-                id="project-bio"
-                role="tabpanel"
-                aria-labelledby="tab-bio"
-                hidden
-              >
-                <div class="project-visual">
-                  <img
-                    src="fotos/bio.png"
-                    width="1200"
-                    height="801"
-                    alt="Prévia da Biocalculadora"
-                    loading="lazy"
-                 >
-                </div>
-                <div class="project-information">
-                  <p class="project-meta">Autoral / ferramenta</p>
-                  <h3>Biocalculadora</h3>
-                  <p class="description">
-                    Ferramenta para análise da qualidade do bioetanol seguindo
-                    normas da ANP e ABNT.
-                  </p>
-                  <div class="project-tech">
-                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
-                  </div>
-                  <a
-                    class="project-link"
-                    href="https://pixelbarz.github.io/biocalculadora/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Abrir projeto Biocalculadora em nova aba"
-                    >Abrir projeto <span class="arrow" aria-hidden="true">↗</span></a
-                  >
-                </div>
-              </article>
-
-              <article
-                class="project-panel"
-                id="project-study"
-                role="tabpanel"
-                aria-labelledby="tab-study"
-                hidden
-              >
-                <div class="project-visual">
-                  <img
-                    src="fotos/studyos.jpg"
-                    width="736"
-                    height="981"
-                    alt="Prévia do StudyOS"
-                    loading="lazy"
-                 >
-                </div>
-                <div class="project-information">
-                  <p class="project-meta">Autoral / produtividade</p>
-                  <h3>StudyOS</h3>
-                  <p class="description">
-                    Planner de estudos direto e sem distração, feito para
-                    concentrar o que importa.
-                  </p>
-                  <div class="project-tech">
-                    <span>HTML</span><span>CSS</span><span>Typescript</span>
-                  </div>
-                  <a
-                    class="project-link"
-                    href="https://pixelbarz.github.io/studyos/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Abrir projeto StudyOS em nova aba"
-                    >Abrir projeto <span class="arrow" aria-hidden="true">↗</span></a
-                  >
-                </div>
-              </article>
-
-              <article
-                class="project-panel"
-                id="project-teemo"
-                role="tabpanel"
-                aria-labelledby="tab-teemo"
-                hidden
-              >
-                <div class="project-visual">
-                  <img
-                    src="fotos/teemobot.jpg"
-                    width="500"
-                    height="500"
-                    alt="Prévia do site TeemoBOT"
-                    loading="lazy"
-                 >
-                </div>
-                <div class="project-information">
-                  <p class="project-meta">Autoral / bot de Discord</p>
-                  <h3>TeemoBOT</h3>
-                  <p class="description">
-                    Site oficial do bot: economia, recompensas, moderação e um
-                    manual completo de comandos.
-                  </p>
-                  <div class="project-tech">
-                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
-                  </div>
-                  <a
-                    class="project-link"
-                    href="https://pixelbarz.github.io/TeemoBOTSITE/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Abrir projeto TeemoBOT em nova aba"
-                    >Abrir projeto <span class="arrow" aria-hidden="true">↗</span></a
-                  >
-                </div>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <section
-          class="scene contact-scene"
-          id="contato"
-          data-scene="contato"
-          aria-labelledby="contact-title"
-          hidden
-        >
-          <p class="doc-head">
-            <span class="doc-mark" aria-hidden="true"></span>
-            <span>Ficha 04 / Canal aberto</span>
-            <span>ref. PX-004</span>
-          </p>
-
-          <div class="contact-grid">
-            <div class="contact-title">
-              <p class="scene-kicker">Canal aberto</p>
-              <h2 id="contact-title" tabindex="-1">Tem uma ideia<br>pedindo forma?</h2>
-              <p>
-                Vamos construir algo que seja bom de ver e ainda melhor de usar.
-              </p>
-            </div>
-
-            <ul class="contact-list">
-              <li>
-                <a
-                  href="https://www.linkedin.com/in/jos%C3%A9-braz-9842023a8/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="LinkedIn, abrir em nova aba"
-                >
-                  <span class="name">LinkedIn</span>
-                  <small>trajetória e contato</small>
-                  <span class="arrow" aria-hidden="true">↗</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://github.com/pixelbarz"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="GitHub, abrir em nova aba"
-                >
-                  <span class="name">GitHub</span>
-                  <small>repositórios e código</small>
-                  <span class="arrow" aria-hidden="true">↗</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://x.com/pixelbarz"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Twitter / X, abrir em nova aba"
-                >
-                  <span class="name">Twitter / X</span>
-                  <small>ideias e atualizações</small>
-                  <span class="arrow" aria-hidden="true">↗</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://pixelbarz.github.io/linksdobarz/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Meus links, abrir em nova aba"
-                >
-                  <span class="name">Meus links</span>
-                  <small>tudo em um lugar</small>
-                  <span class="arrow" aria-hidden="true">↗</span>
-                </a>
-              </li>
-            </ul>
-
-            <p class="contact-signoff">PixelBarz</p>
-          </div>
-        </section>
+    <a class="skip" href="#inicio" data-t="skip">Pular para o conteúdo</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#inicio">
+          <img src="favicon.ico" width="28" height="28" alt="" />José Braz
+        </a>
+        <nav id="nav" aria-label="Principal"></nav>
+        <div class="utilities">
+          <button id="lang" type="button">PT / EN</button
+          ><button id="theme" type="button" aria-label="Tema escuro"></button
+          ><button
+            id="menu"
+            aria-expanded="false"
+            aria-controls="nav"
+            aria-label="Menu"
+          >
+            ☰
+          </button>
+        </div>
       </div>
-
-      <footer class="system-footer">
-        <span id="sceneStatus" aria-live="polite" aria-atomic="true">01 / início</span>
-        <span>Teclas 1–4 / ← →</span>
-        <span>© <i id="year"></i> PixelBarz</span>
-      </footer>
+    </header>
+    <main>
+      <section
+        id="inicio"
+        class="hero wrap"
+        tabindex="-1"
+        aria-labelledby="name"
+      >
+        <div class="hero-copy">
+          <p class="greeting">
+            <span aria-hidden="true"></span><span id="greet">Olá, eu sou</span>
+          </p>
+          <h1 id="name">José Braz<span>.</span></h1>
+          <p class="role" data-t="role">
+            Desenvolvedor front-end &amp; estudante.
+          </p>
+          <p class="intro" data-t="intro">
+            Estou no Ensino Médio, construo interfaces e estudo o que acontece
+            por trás delas. Meu próximo passo é a engenharia de software.
+          </p>
+          <div class="actions">
+            <a class="primary" href="#projetos"
+              ><span data-t="explore">Explorar projetos</span>
+              <span aria-hidden="true">↘</span></a
+            ><a class="secondary" href="#contato" data-t="reach"
+              >Entrar em contato</a
+            >
+          </div>
+          <div id="social" class="social"></div>
+        </div>
+        <figure class="portrait">
+          <div class="board">
+            <div class="register" aria-hidden="true">+<span>+</span></div>
+            <div class="print">
+              <img
+                src="fotos/lpfp.jpg"
+                alt="Avatar de mangá usado por PixelBarz"
+                id="avatar"
+                width="480"
+                height="479"
+                fetchpriority="high"
+              />
+              <div class="signature">PixelBarz</div>
+            </div>
+            <div class="register bottom" aria-hidden="true">
+              +<span>+</span>
+            </div>
+          </div>
+          <figcaption>
+            <span data-t="figure">Fig. 01 — Avatar pessoal</span
+            ><span>PX / JB</span>
+          </figcaption>
+        </figure>
+      </section>
+      <section class="work band" id="projetos">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="label" data-t="selection">Seleção de trabalhos</p>
+              <h2 data-t="projects">Projetos</h2>
+            </div>
+            <a
+              class="textlink"
+              href="https://github.com/pixelbarz?tab=repositories"
+              >GitHub <span aria-hidden="true">↗</span></a
+            >
+          </div>
+          <div class="gallery" id="featured"></div>
+          <details id="archive">
+            <summary data-t="archive">Mais projetos</summary>
+            <div id="others" class="gallery"></div>
+          </details>
+        </div>
+      </section>
+      <section id="perfil" class="wrap split">
+        <h2 data-t="about">Sobre mim</h2>
+        <div>
+          <p class="lead" data-t="bio"></p>
+          <p data-t="personal"></p>
+          <h3 class="subhead" data-t="tools">Tecnologias e ferramentas</h3>
+          <ul class="tools" id="tools"></ul>
+        </div>
+      </section>
+      <section class="band" id="jornada">
+        <div class="wrap split">
+          <h2 data-t="journey">Jornada</h2>
+          <ol class="timeline" id="timeline"></ol>
+        </div>
+      </section>
+      <section class="wrap split" id="estudos">
+        <div>
+          <p class="label" data-t="studies">Estudos</p>
+          <h2 data-t="now">Atualmente</h2>
+        </div>
+        <div id="notes"></div>
+      </section>
+      <section id="contato" class="contact">
+        <div class="wrap split">
+          <div>
+            <p class="label" data-t="contact">Contato</p>
+            <h2 data-t="hello">Vamos conversar?</h2>
+            <p data-t="invite"></p>
+          </div>
+          <div class="channels" id="channels"></div>
+        </div>
+      </section>
     </main>
-
-    <script src="script.js"></script>
+    <footer class="wrap">
+      <span>© <span id="year"></span> José Braz</span
+      ><button id="sound" aria-pressed="false"></button
+      ><a href="#inicio" data-t="top">Voltar ao início ↑</a>
+    </footer>
+    <audio id="audio" src="persona.mp3" loop preload="none"></audio>
   </body>
 </html>
